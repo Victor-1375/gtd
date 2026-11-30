@@ -99,7 +99,7 @@
     {
       "id": "t_1795103447054",
       "name": "Recoger cédula extranjería",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": "2026-11-30",
       "startTime": null,
       "endTime": null,
@@ -107,7 +107,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-19",
+      "statusDate": "2026-11-30",
       "tz": "America/Bogota",
       "description": null
     },
