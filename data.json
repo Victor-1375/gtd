@@ -293,7 +293,7 @@
     {
       "id": "t_1794440271300",
       "name": "Leer reflexiones de Varden sobre la migración",
-      "status": "Next Action",
+      "status": "Reevaluate",
       "dueDate": null,
       "startTime": null,
       "endTime": null,
@@ -301,7 +301,7 @@
       "situation": "Formación",
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-11",
+      "statusDate": "2026-12-01",
       "description": "https://coramfratribus.com/life-illumined/migration/"
     },
     {
