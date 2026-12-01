@@ -357,8 +357,9 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-11",
-      "description": "¿Podrías grabar las tres meditaciones del retiro mensual de marzo? serían tus meditaciones de despedida. El tema general de ese mes es Cuaresma (I): Las prácticas cuaresmales en el sermón de la montaña (Mt 6,1-8.16-18).\nLa idea sería tenerlas listas durante la semana anterior al primer fin de semana de marzo para que Juanes (un practicante de comunicación en la capellanía de Unisabana) tenga tiempo de pulir/editar los audios antes de compartirlos."
+      "statusDate": "2026-12-01",
+      "description": "¿Podrías grabar las tres meditaciones del retiro mensual de marzo? serían tus meditaciones de despedida. El tema general de ese mes es Cuaresma (I): Las prácticas cuaresmales en el sermón de la montaña (Mt 6,1-8.16-18).\nLa idea sería tenerlas listas durante la semana anterior al primer fin de semana de marzo para que Juanes (un practicante de comunicación en la capellanía de Unisabana) tenga tiempo de pulir/editar los audios antes de compartirlos.",
+      "tz": "America/Bogota"
     },
     {
       "id": "t_1794439334783_done",
