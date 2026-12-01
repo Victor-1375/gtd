@@ -307,7 +307,7 @@
     {
       "id": "t_1794440184190",
       "name": "Leer Venite ad me, sobre la transmisión de la fe",
-      "status": "Next Action",
+      "status": "Reevaluate",
       "dueDate": null,
       "startTime": null,
       "endTime": null,
@@ -315,7 +315,7 @@
       "situation": "Formación",
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-11",
+      "statusDate": "2026-12-01",
       "description": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20261022_venite-ad-me_sp.html"
     },
     {
