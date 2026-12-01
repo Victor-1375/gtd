@@ -67,6 +67,20 @@
   ],
   "tasks": [
     {
+      "id": "t_1796147131046_done",
+      "name": "Columna Omnes",
+      "status": "Completed",
+      "dueDate": "2026-12-05",
+      "startTime": null,
+      "endTime": null,
+      "projectId": null,
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "statusDate": "2026-12-01",
+      "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre"
+    },
+    {
       "id": "t_1796142750932",
       "name": "Preparar meditación cv 8º",
       "status": "Next Action",
@@ -562,14 +576,14 @@
       "id": "t_1793754006773",
       "name": "Columna Omnes",
       "status": "Next Action",
-      "dueDate": "2026-12-05",
+      "dueDate": "2027-01-05",
       "startTime": null,
       "endTime": null,
       "projectId": null,
       "situation": null,
       "person": null,
       "recurrence": "monthly",
-      "statusDate": "2026-11-04",
+      "statusDate": "2026-12-01",
       "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre"
     },
     {
