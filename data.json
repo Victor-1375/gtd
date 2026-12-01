@@ -144,7 +144,7 @@
     {
       "id": "t_1795274288696",
       "name": "Enviar a Pili las clases de historia de la Obra",
-      "status": "Inbox",
+      "status": "Completed",
       "dueDate": null,
       "startTime": null,
       "endTime": null,
@@ -152,7 +152,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-21",
+      "statusDate": "2026-12-01",
       "tz": "America/Bogota",
       "description": null
     },
