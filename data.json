@@ -144,7 +144,7 @@
     {
       "id": "t_1796055417331",
       "name": "Enviar vídeo ornamentos mamá",
-      "status": "Inbox",
+      "status": "Completed",
       "dueDate": null,
       "startTime": null,
       "endTime": null,
@@ -152,7 +152,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-11-30",
+      "statusDate": "2026-12-01",
       "tz": "America/Bogota",
       "description": null
     },
