@@ -98,7 +98,7 @@
     {
       "id": "t_1796142750932",
       "name": "Preparar meditación cv 8º",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": "2026-12-02",
       "startTime": null,
       "endTime": null,
@@ -106,7 +106,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-12-01",
+      "statusDate": "2026-12-04",
       "tz": "America/Bogota",
       "description": null
     },
