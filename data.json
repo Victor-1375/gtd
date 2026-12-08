@@ -67,6 +67,21 @@
   ],
   "tasks": [
     {
+      "id": "t_1796730117717",
+      "name": "Pasar Cartas III a Obsidian",
+      "status": "Next Action",
+      "dueDate": null,
+      "startTime": null,
+      "endTime": null,
+      "projectId": null,
+      "situation": "Compu",
+      "person": null,
+      "recurrence": "none",
+      "statusDate": "2026-12-08",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1796147154282",
       "name": "Preparar meditación Casona",
       "status": "Completed",
