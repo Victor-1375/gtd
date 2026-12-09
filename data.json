@@ -67,6 +67,21 @@
   ],
   "tasks": [
     {
+      "id": "t_1796787919837",
+      "name": "Decir a Alejo libro Varden leído (castidad)",
+      "status": "Inbox",
+      "dueDate": null,
+      "startTime": null,
+      "endTime": null,
+      "projectId": null,
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "statusDate": "2026-12-09",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1796730117717",
       "name": "Pasar Cartas III a Obsidian",
       "status": "Next Action",
