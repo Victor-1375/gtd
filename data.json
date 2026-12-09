@@ -689,7 +689,7 @@
     {
       "id": "t_1793232582011",
       "name": "Llamar o nota de voz a Álvaro Gómez",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": null,
       "startTime": null,
       "endTime": null,
@@ -697,7 +697,7 @@
       "situation": "Llamadas",
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-10-29",
+      "statusDate": "2026-12-09",
       "description": null
     },
     {
