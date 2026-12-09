@@ -67,6 +67,20 @@
   ],
   "tasks": [
     {
+      "id": "t_1796843305531_done",
+      "name": "cug",
+      "status": "Completed",
+      "dueDate": "2026-12-05",
+      "startTime": null,
+      "endTime": null,
+      "projectId": null,
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "statusDate": "2026-12-09",
+      "description": null
+    },
+    {
       "id": "t_1796787919837",
       "name": "Decir a Alejo libro Varden leído (castidad)",
       "status": "Inbox",
@@ -635,14 +649,14 @@
       "id": "t_1793580217277",
       "name": "cug",
       "status": "Next Action",
-      "dueDate": "2026-12-05",
+      "dueDate": "2027-01-05",
       "startTime": null,
       "endTime": null,
       "projectId": null,
       "situation": null,
       "person": null,
       "recurrence": "monthly",
-      "statusDate": "2026-11-11",
+      "statusDate": "2026-12-09",
       "description": null
     },
     {
