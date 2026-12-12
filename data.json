@@ -76,6 +76,21 @@
   ],
   "tasks": [
     {
+      "id": "t_1797095678059",
+      "name": "Añadir los 10 libros más relevantes de la bibliografía en españo",
+      "status": "Next Action",
+      "dueDate": null,
+      "startTime": null,
+      "endTime": null,
+      "projectId": "p_1797095641694",
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "statusDate": "2026-12-12",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1796919574534",
       "name": "Tiquetes Medellín",
       "status": "Inbox",
