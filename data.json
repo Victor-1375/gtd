@@ -63,6 +63,15 @@
       "dueDate": null,
       "person": null,
       "notes": null
+    },
+    {
+      "id": "p_1797095641694",
+      "name": "Entregar tesis con correcciones",
+      "area": "TESIS",
+      "status": "Active",
+      "dueDate": "2027-01-09",
+      "person": "Don Francesco Russo",
+      "notes": null
     }
   ],
   "tasks": [
