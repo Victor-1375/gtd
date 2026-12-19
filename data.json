@@ -93,15 +93,15 @@
     {
       "id": "t_1796919574534",
       "name": "Tiquetes Medellín",
-      "status": "Inbox",
-      "dueDate": null,
+      "status": "Next Action",
+      "dueDate": "2026-12-20",
       "startTime": null,
       "endTime": null,
       "projectId": null,
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-12-10",
+      "statusDate": "2026-12-19",
       "tz": "America/Bogota",
       "description": null
     },
