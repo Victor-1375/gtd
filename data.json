@@ -93,7 +93,7 @@
     {
       "id": "t_1796919574534",
       "name": "Tiquetes Medellín",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": "2026-12-20",
       "startTime": null,
       "endTime": null,
@@ -101,7 +101,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "statusDate": "2026-12-19",
+      "statusDate": "2026-12-25",
       "tz": "America/Bogota",
       "description": null
     },
