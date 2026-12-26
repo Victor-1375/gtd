@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gtd-cache-v2';
+const CACHE_NAME = 'gtd-cache-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -25,16 +25,37 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Ignorar las llamadas a la API de GitHub (las maneja la lógica de la app)
-  if (event.request.url.includes('api.github.com')) {
+  const url = event.request.url;
+
+  // Ignorar llamadas a la API de GitHub (las gestiona directamente la app)
+  if (url.includes('api.github.com')) {
     return;
   }
 
-  // Cargar de la red si hay conexión; si no hay cobertura, cargar de la memoria del móvil
+  // Caché rápido para fuentes tipográficas con degradación limpia offline
+  if (url.includes('fonts.googleapis.com') || url.includes('fonts.gstatic.com')) {
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        const networkFetch = fetch(event.request)
+          .then((response) => {
+            if (response && response.status === 200) {
+              const clone = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+            }
+            return response;
+          })
+          .catch(() => cached || new Response('', { status: 204 }));
+        return cached || networkFetch;
+      })
+    );
+    return;
+  }
+
+  // Network-first para los activos de la app, con respaldo offline inmediato
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        if (response && response.status === 200) {
+        if (response && response.status === 200 && event.request.method === 'GET') {
           const clone = response.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
         }

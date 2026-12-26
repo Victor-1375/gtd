@@ -1,6 +1,7 @@
 {
   "name": "Mi GTD",
   "short_name": "GTD",
+  "description": "Sistema personal GTD — Proyectos, Acciones y Revisión Semanal",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#090d16",
