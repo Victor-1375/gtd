@@ -1777,6 +1777,7 @@
     };
     let currentTab = 'mem';
     let memGroupByArea = localStorage.getItem('gtd_mem_group') === 'area'; // false: lista directa, true: agrupado por Área
+    let memNextOpen = false; // Acordeón de Siguientes Acciones en MEM (plegado por defecto)
     let agendaDeferredOpen = true; // Diferidas (Tickler) visibles en Agenda
     let projectFilterStatus = 'Active'; // 'Active' | 'Paused' | 'Completed'
     let reviewSubTab = 'delegated'; // 'delegated' | 'reevaluate' | 'weekly' | 'completed'
@@ -3443,12 +3444,19 @@
 
     function toggleMemGroupMode() {
       memGroupByArea = !memGroupByArea;
+      memNextOpen = true;
       localStorage.setItem('gtd_mem_group', memGroupByArea ? 'area' : 'list');
+      render();
+    }
+
+    function toggleMemNext() {
+      memNextOpen = !memNextOpen;
       render();
     }
 
     function setSituationFilter(s) {
       filterSituation = s;
+      if (s !== '') memNextOpen = true;
       render();
     }
 
@@ -3523,7 +3531,7 @@
       }
     }
 
-    // --- VISTA MEM: FOCO LIMPIO (PARA HOY + SIGUIENTES ACCIONES POR CONTEXTO) ---
+    // --- VISTA MEM: PARA HOY + AGENDA (14 DÍAS) + SIGUIENTES ACCIONES DESPLEGABLES ---
     function renderMEM(container, today) {
       const matchSit = (t) => !filterSituation || t.situation === filterSituation;
 
@@ -3549,31 +3557,37 @@
       const allTodayCombined = [...rawOverdue, ...rawDueToday, ...rawStarred];
       const allTodayIdSet = new Set(allTodayCombined.map(t => t.id));
 
-      // 2. Siguientes Acciones: sin fecha + aviso suave de las que vencen en próximos 5 días
-      const allNextMem = db.tasks.filter(t => {
+      // 2. Agenda cercana (próximos 14 días) para poder adelantar trabajo
+      const allUpcoming14 = db.tasks.filter(t => {
         if (allTodayIdSet.has(t.id)) return false;
         if (t.status === 'Completed' || t.status === 'Eliminated' || t.status === 'Reevaluate') return false;
-        if (!isTaskProjectActive(t) || isTaskDeferred(t, today)) return false;
-        if (!t.dueDate) return t.status === 'Next Action';
+        if (!t.dueDate || !isTaskProjectActive(t) || isTaskDeferred(t, today)) return false;
         const diff = getDaysDiff(t.dueDate, today);
-        return diff >= 1 && diff <= 5;
+        return diff >= 1 && diff <= 14;
+      }).sort((a, b) => a.dueDate.localeCompare(b.dueDate) || (a.startTime || '').localeCompare(b.startTime || ''));
+
+      // 3. Siguientes Acciones (sin fecha) en acordeón desplegable debajo
+      const allNextUndated = db.tasks.filter(t => {
+        if (allTodayIdSet.has(t.id)) return false;
+        return t.status === 'Next Action' && !t.dueDate && isTaskProjectActive(t) && !isTaskDeferred(t, today);
       });
 
-      const memPoolForCounts = [...allTodayCombined, ...allNextMem];
+      const memPoolForCounts = [...allTodayCombined, ...allUpcoming14, ...allNextUndated];
       const todayItems = allTodayCombined.filter(matchSit);
-      const nextItems = sortMemNextActions(allNextMem.filter(matchSit), today);
+      const upcomingItems = allUpcoming14.filter(matchSit);
+      const nextItems = sortMemNextActions(allNextUndated.filter(matchSit), today);
 
       let html = `
         <div class="mem-toolbar">
           ${renderSituationFilterBar(memPoolForCounts) || '<div style="flex:1;"></div>'}
-          <button class="group-toggle-btn ${memGroupByArea ? 'active' : ''}" onclick="toggleMemGroupMode()" title="Alternar entre lista directa y agrupación por Área">
+          <button class="group-toggle-btn ${memGroupByArea ? 'active' : ''}" onclick="toggleMemGroupMode()" title="Alternar Siguientes Acciones entre lista directa y agrupación por Área">
             ${memGroupByArea ? '⊞ Por Área' : '≡ Lista'}
           </button>
         </div>
         <div id="subview-content">
       `;
 
-      // Bloque "Para Hoy" — solo se renderiza si tiene tareas (cero cajas vacías)
+      // Bloque 1: "Para Hoy" — solo se renderiza si tiene tareas (cero cajas vacías)
       if (todayItems.length > 0) {
         html += `
           <div class="today-focus-block">
@@ -3583,19 +3597,31 @@
         `;
       }
 
-      // Bloque "Siguientes Acciones" — visible de inmediato
-      if (nextItems.length === 0 && todayItems.length === 0) {
-        html += `
-          <div class="empty-state">
-            <div style="font-size:1.6rem; margin-bottom:6px;">✨</div>
-            <div class="empty-state-title">Todo despejado${filterSituation ? ` en ${escapeHTML(filterSituation)}` : ''}</div>
-            <div class="empty-state-sub">No hay acciones pendientes ahora mismo. Revisa tu Agenda o captura una nueva acción con +.</div>
-          </div>
-        `;
-      } else if (nextItems.length > 0) {
-        html += `<div class="section-title" style="margin-top:${todayItems.length > 0 ? '14px' : '4px'};">🎯 Siguientes Acciones <span class="count-pill">${nextItems.length}</span></div>`;
+      // Bloque 2: "Próximos 14 días" — visible antes de Siguientes Acciones para adelantar trabajo
+      html += `
+        <div class="section-header" style="margin-top:${todayItems.length > 0 ? '14px' : '4px'};">
+          <span class="section-title">📅 Próximos 14 días <span class="count-pill">${upcomingItems.length}</span></span>
+          <button class="btn btn-ghost btn-xs" onclick="switchTab('agenda')">Agenda completa →</button>
+        </div>
+      `;
+      if (upcomingItems.length > 0) {
+        html += upcomingItems.map(t => renderTaskCard(t, today)).join('');
+      } else {
+        html += `<p style="color:var(--text-muted); font-size:0.81rem; margin:2px 2px 10px;">Sin entregas ni citas en los próximos 14 días${filterSituation ? ` en ${escapeHTML(filterSituation)}` : ''}.</p>`;
+      }
 
-        if (!memGroupByArea) {
+      // Bloque 3: "Siguientes Acciones" — desplegable debajo
+      html += `
+        <div class="section-header" style="cursor:pointer; user-select:none; margin-top:20px;" onclick="toggleMemNext()">
+          <span class="section-title">🎯 Siguientes Acciones <span class="count-pill">${nextItems.length}</span></span>
+          <span class="btn btn-secondary btn-xs">${memNextOpen ? '▲ Plegar' : '▼ Desplegar'}</span>
+        </div>
+      `;
+
+      if (memNextOpen) {
+        if (nextItems.length === 0) {
+          html += `<p style="color:var(--text-muted); font-size:0.82rem; padding:4px 2px;">Sin acciones sueltas disponibles${filterSituation ? ` en ${escapeHTML(filterSituation)}` : ''}.</p>`;
+        } else if (!memGroupByArea) {
           html += nextItems.map(t => renderTaskCard(t, today)).join('');
         } else {
           const areaOrder = [...db.areas];
@@ -3616,12 +3642,12 @@
           areaOrder.forEach(area => {
             const list = grouped[area];
             if (!list || list.length === 0) return;
-            html += `<div class="section-title" style="margin:14px 0 7px; font-size:0.71rem; color:var(--primary);">${escapeHTML(area)} <span class="count-pill">${list.length}</span></div>`;
+            html += `<div class="section-title" style="margin:12px 0 6px; font-size:0.71rem; color:var(--primary);">${escapeHTML(area)} <span class="count-pill">${list.length}</span></div>`;
             html += list.map(t => renderTaskCard(t, today)).join('');
           });
 
           if (loose.length > 0) {
-            html += `<div class="section-title" style="margin:14px 0 7px; font-size:0.71rem;">Sueltas <span class="count-pill">${loose.length}</span></div>`;
+            html += `<div class="section-title" style="margin:12px 0 6px; font-size:0.71rem;">Sueltas <span class="count-pill">${loose.length}</span></div>`;
             html += loose.map(t => renderTaskCard(t, today)).join('');
           }
         }
