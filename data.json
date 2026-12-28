@@ -85,6 +85,24 @@
   ],
   "tasks": [
     {
+      "id": "t_1798472953719",
+      "name": "Preparar plan de meditaciones",
+      "status": "Next Action",
+      "dueDate": null,
+      "deferDate": null,
+      "startTime": null,
+      "endTime": null,
+      "projectId": "p_1798472940157",
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "starred": false,
+      "reviewedUntil": null,
+      "statusDate": "2026-12-28",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1798233659220",
       "name": "Enviar a Luismi Villa Pinzone y Timothy Gallagher",
       "status": "Next Action",
