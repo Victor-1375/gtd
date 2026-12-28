@@ -81,6 +81,15 @@
       "dueDate": "2027-01-09",
       "person": null,
       "notes": null
+    },
+    {
+      "id": "p_1798473276709",
+      "name": "Viaje a Madrid",
+      "area": "PERSONAL",
+      "status": "Active",
+      "dueDate": "2027-03-05",
+      "person": null,
+      "notes": null
     }
   ],
   "tasks": [
