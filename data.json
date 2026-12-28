@@ -72,6 +72,15 @@
       "dueDate": "2027-01-09",
       "person": "Don Francesco Russo",
       "notes": null
+    },
+    {
+      "id": "p_1798472940157",
+      "name": "Convivencia jóvenes enero tbl",
+      "area": "Pastoral",
+      "status": "Active",
+      "dueDate": "2027-01-09",
+      "person": null,
+      "notes": null
     }
   ],
   "tasks": [
@@ -88,7 +97,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-25",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1797095678059",
@@ -103,7 +115,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-25",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796919574534",
@@ -118,7 +133,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-25",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796857544350",
@@ -133,7 +151,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-15",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796843305531_done",
@@ -147,7 +168,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-09",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796787919837",
@@ -162,7 +186,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-19",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796730117717",
@@ -177,7 +204,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-08",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796147154282",
@@ -192,7 +222,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-04",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796147131046_done",
@@ -206,7 +239,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-01",
-      "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre"
+      "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796142750932",
@@ -221,7 +257,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-04",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796142215338",
@@ -236,7 +275,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796142205723",
@@ -251,7 +293,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-04",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796142149172",
@@ -266,7 +311,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796136736463",
@@ -281,7 +329,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796136727017",
@@ -296,7 +347,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1796055417331",
@@ -311,7 +365,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1795549479760",
@@ -326,7 +383,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-24",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1795274288696",
@@ -341,7 +401,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1795103447054",
@@ -356,7 +419,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-30",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1795056008864",
@@ -371,7 +437,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-19",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794968338917",
@@ -386,7 +455,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-19",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794939857422",
@@ -400,7 +472,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-18",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794867538407",
@@ -415,7 +490,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-19",
       "tz": "America/Bogota",
-      "description": "https://www.collationes.org/recurso/19/231/retiros-mensuales-san-gabriel-enero-2021#octubre-diciembre"
+      "description": "https://www.collationes.org/recurso/19/231/retiros-mensuales-san-gabriel-enero-2021#octubre-diciembre",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794867509448",
@@ -430,7 +508,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-19",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794867486983",
@@ -445,7 +526,10 @@
       "recurrence": "none",
       "statusDate": "2026-11-19",
       "tz": "America/Bogota",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794440271300",
@@ -459,7 +543,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-01",
-      "description": "https://coramfratribus.com/life-illumined/migration/"
+      "description": "https://coramfratribus.com/life-illumined/migration/",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794440184190",
@@ -473,7 +560,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-01",
-      "description": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20261022_venite-ad-me_sp.html"
+      "description": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20261022_venite-ad-me_sp.html",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794440108044",
@@ -487,7 +577,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": "https://mail.google.com/mail/u/0/#inbox/QgrcJHrtxBBNbVLmGGhgRLQmGtdcnPsmthv"
+      "description": "https://mail.google.com/mail/u/0/#inbox/QgrcJHrtxBBNbVLmGGhgRLQmGtdcnPsmthv",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794439844295",
@@ -501,7 +594,10 @@
       "person": "Andrés Cárdenas",
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794439650075",
@@ -516,7 +612,10 @@
       "recurrence": "none",
       "statusDate": "2026-12-01",
       "description": "¿Podrías grabar las tres meditaciones del retiro mensual de marzo? serían tus meditaciones de despedida. El tema general de ese mes es Cuaresma (I): Las prácticas cuaresmales en el sermón de la montaña (Mt 6,1-8.16-18).\nLa idea sería tenerlas listas durante la semana anterior al primer fin de semana de marzo para que Juanes (un practicante de comunicación en la capellanía de Unisabana) tenga tiempo de pulir/editar los audios antes de compartirlos.",
-      "tz": "America/Bogota"
+      "tz": "America/Bogota",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794439334783_done",
@@ -530,7 +629,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794277856580",
@@ -544,7 +646,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-16",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794257337240",
@@ -558,7 +663,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794257270171",
@@ -572,7 +680,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794256990264",
@@ -586,7 +697,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-09",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794256952402",
@@ -600,7 +714,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-10",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794256927528",
@@ -614,7 +731,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-12",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794051848354",
@@ -628,7 +748,10 @@
       "person": "Checho Pardo",
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1794003983232",
@@ -642,7 +765,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-12",
-      "description": "Chico Monteverde. Quedar en la U"
+      "description": "Chico Monteverde. Quedar en la U",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793986586113",
@@ -656,7 +782,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-18",
-      "description": "https://apps.migracioncolombia.gov.co/citas"
+      "description": "https://apps.migracioncolombia.gov.co/citas",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793986236159",
@@ -670,7 +799,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-07",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793986212235",
@@ -684,7 +816,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-07",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793754045382",
@@ -698,7 +833,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-04",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793754006773",
@@ -712,7 +850,10 @@
       "person": null,
       "recurrence": "monthly",
       "statusDate": "2026-12-01",
-      "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre"
+      "description": "Se entrega en:\n5 de diciembre\n10 de febrero\n10 de abril\n10 de junio\n10 de octubre",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793580217277",
@@ -726,7 +867,10 @@
       "person": null,
       "recurrence": "monthly",
       "statusDate": "2026-12-09",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793374288800",
@@ -740,7 +884,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-01",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793374262851",
@@ -754,7 +901,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-10-30",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793291815039",
@@ -768,7 +918,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-10-29",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793232597797",
@@ -782,7 +935,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-09",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793232582011",
@@ -796,7 +952,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-12-09",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793232564220",
@@ -810,7 +969,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-11-07",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793229622522",
@@ -824,7 +986,10 @@
       "person": "Alejo Macía",
       "recurrence": "none",
       "statusDate": "2026-11-11",
-      "description": "Comentar sobre su experiencia en las clases con las chicas de Confirmación."
+      "description": "Comentar sobre su experiencia en las clases con las chicas de Confirmación.",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793218303782",
@@ -838,7 +1003,10 @@
       "person": "David Samudio",
       "recurrence": "none",
       "statusDate": "2026-11-01",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793218277201",
@@ -852,7 +1020,10 @@
       "person": null,
       "recurrence": "none",
       "statusDate": "2026-10-28",
-      "description": null
+      "description": null,
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793192330156",
@@ -866,7 +1037,10 @@
       "person": null,
       "description": null,
       "recurrence": "none",
-      "statusDate": "2026-10-28"
+      "statusDate": "2026-10-28",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793154600747",
@@ -880,7 +1054,10 @@
       "person": "Gabriel García",
       "description": null,
       "recurrence": "none",
-      "statusDate": "2026-11-11"
+      "statusDate": "2026-11-11",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793154240819",
@@ -894,7 +1071,10 @@
       "person": null,
       "description": null,
       "recurrence": "none",
-      "statusDate": "2026-10-28"
+      "statusDate": "2026-10-28",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793148596574",
@@ -908,7 +1088,10 @@
       "person": "Don Francesco Russo",
       "description": null,
       "recurrence": "none",
-      "statusDate": "2026-11-28"
+      "statusDate": "2026-11-28",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793148288340",
@@ -921,7 +1104,10 @@
       "situation": null,
       "person": null,
       "description": null,
-      "recurrence": "none"
+      "recurrence": "none",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793147264286",
@@ -934,7 +1120,10 @@
       "situation": null,
       "person": "Paquito",
       "description": "Bla bla bla",
-      "recurrence": "none"
+      "recurrence": "none",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     },
     {
       "id": "t_1793112616823",
@@ -944,7 +1133,10 @@
       "projectId": null,
       "situation": "En casa",
       "description": null,
-      "recurrence": "none"
+      "recurrence": "none",
+      "deferDate": null,
+      "reviewedUntil": null,
+      "starred": false
     }
   ]
 }
