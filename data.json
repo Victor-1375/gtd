@@ -168,7 +168,7 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "starred": false,
+      "starred": true,
       "reviewedUntil": null,
       "statusDate": "2026-12-28",
       "tz": "America/Bogota",
