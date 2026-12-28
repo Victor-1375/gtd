@@ -94,6 +94,24 @@
   ],
   "tasks": [
     {
+      "id": "t_1798473304147",
+      "name": "Quedar con Jesús Baiget",
+      "status": "Next Action",
+      "dueDate": null,
+      "deferDate": "2027-01-27",
+      "startTime": null,
+      "endTime": null,
+      "projectId": "p_1798473276709",
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "starred": false,
+      "reviewedUntil": null,
+      "statusDate": "2026-12-28",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1798473112238",
       "name": "Apartado IV: temas 26 y 27",
       "status": "Next Action",
