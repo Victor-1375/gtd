@@ -94,6 +94,24 @@
   ],
   "tasks": [
     {
+      "id": "t_1798556883007",
+      "name": "Cambiar llantas",
+      "status": "Next Action",
+      "dueDate": "2026-12-30",
+      "deferDate": null,
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "projectId": null,
+      "situation": null,
+      "person": null,
+      "recurrence": "none",
+      "starred": false,
+      "reviewedUntil": null,
+      "statusDate": "2026-12-29",
+      "tz": "America/Bogota",
+      "description": null
+    },
+    {
       "id": "t_1798473304147",
       "name": "Quedar con Jesús Baiget",
       "status": "Next Action",
