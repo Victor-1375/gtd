@@ -240,7 +240,7 @@
     {
       "id": "t_1798472953719",
       "name": "Preparar plan de meditaciones",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": null,
       "deferDate": null,
       "startTime": null,
@@ -249,9 +249,9 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "starred": true,
+      "starred": false,
       "reviewedUntil": null,
-      "statusDate": "2026-12-28",
+      "statusDate": "2026-12-30",
       "tz": "America/Bogota",
       "description": null
     },
