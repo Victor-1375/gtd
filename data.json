@@ -222,7 +222,7 @@
     {
       "id": "t_1798473044107",
       "name": "Apartado IV: temas 14 y 15",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": "2027-01-02",
       "deferDate": null,
       "startTime": null,
@@ -231,9 +231,9 @@
       "situation": null,
       "person": null,
       "recurrence": "none",
-      "starred": true,
+      "starred": false,
       "reviewedUntil": null,
-      "statusDate": "2026-12-28",
+      "statusDate": "2026-12-31",
       "tz": "America/Bogota",
       "description": null
     },
