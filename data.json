@@ -96,7 +96,7 @@
     {
       "id": "t_1798583912281",
       "name": "For king and country",
-      "status": "Next Action",
+      "status": "Completed",
       "dueDate": "2026-12-31",
       "deferDate": null,
       "startTime": null,
@@ -107,7 +107,7 @@
       "recurrence": "none",
       "starred": false,
       "reviewedUntil": null,
-      "statusDate": "2026-12-29",
+      "statusDate": "2026-12-31",
       "tz": "America/Bogota",
       "description": null
     },
